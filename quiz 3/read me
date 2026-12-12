@@ -1,1 +1,29 @@
+# Supabase CRUD Submission App
 
+A Flutter application connected to **Supabase** that provides a submission form, full CRUD record management, and a live table view for `submissions_table`.
+
+## Features
+
+- **Submission Form (`Create Entry`):** Collects `Full Name`, `Email`, `Phone`, `Address`, and `Gender`, then submits data directly to Supabase.
+- **Records • CRUD Management:** Displays saved entries as cards with **Edit**, **Delete**, and **Refresh Data** actions.
+- **Detail View:** View individual record details through `detail_screen.dart`.
+- **Supabase Table View:** Inspects `submissions_table` records (`Name`, `Email`, `Phone`) with live row count and CRUD status feedback.
+- **Database Setup & Service Layer:** Includes SQL schema setup (`supabase_setup.sql`), a data model (`submission_model.dart`), and service integration (`supabase_service.dart`).
+
+## Project Structure
+
+- `main.dart` — Application entry point and route/theme setup
+- `form_screen.dart` — Form screen for creating and submitting entries to Supabase
+- `records_screen.dart` — Screen displaying submitted records with edit, delete, and refresh options
+- `detail_screen.dart` — Screen for inspecting detailed record information
+- `submission_model.dart` — Data model for submission entries
+- `supabase_service.dart` — Handles Supabase client operations (insert, read, update, delete)
+- `supabase_setup.sql` — SQL script for creating/configuring the Supabase database table
+- `pubspec.yaml` — Project dependencies and asset configuration
+
+## Screenshots
+
+- **Submission Form:** Create Entry form with fields for Full Name, Email, Phone, Address, Gender, and **Submit to Supabase** button.
+- **Records • CRUD:** Displays saved user cards with **Edit**, **Delete**, and **Refresh Data** controls.
+- **Supabase Table:** Shows `submissions_table` rows (`Name`, `Email`, `Phone`) and confirmation that insert, update, and delete operations are reflected.
+[cite: 10, 11, 12, 13]
