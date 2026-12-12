@@ -8,3 +8,28 @@ LabAssignment02/
         ├── home_screen.dart
         ├── result_screen.dart
         └── history_screen.dart
+# Number Game (Guess the Number)
+
+A Flutter mobile game where players guess a secret number between **1 and 100**, receive instant feedback, and view past game results saved locally[cite: 1, 2, 3, 4].
+
+## Features
+
+- **Number Guessing Gameplay:** Guess a number between 1 and 100 and submit guesses through a clean mobile interface[cite: 4].
+- **Instant Result Feedback:** Displays whether a guess is too high/low or correct along with a confirmation that the result is saved to history[cite: 2, 3].
+- **Play Again Flow:** Quickly start a new round after viewing the result[cite: 2, 3].
+- **Game History:** Stores results locally using a database helper and lets users review previous rounds[cite: 1, 2, 3, 4].
+
+## Project Structure
+
+- `main.dart` — Application entry point and root setup[cite: 1].
+- `home_screen.dart` — Main game screen for entering guesses between 1 and 100[cite: 1, 4].
+- `result_screen.dart` — Displays guess outcome (*Too High* / *Correct*), replay option, and history navigation[cite: 1, 2, 3].
+- `history_screen.dart` — Displays saved game history[cite: 1, 2, 3, 4].
+- `database_helper.dart` — Handles local database operations for saving and retrieving game history[cite: 1, 2, 3, 4].
+- `pubspec.yaml` — Project dependencies and asset configuration[cite: 1].
+
+## Screenshots
+
+- **Home Screen:** Guess the Number (1–100) with guess input, submit button, and game history access[cite: 4].
+- **Result Screen (Too High):** Shows feedback to guess a smaller number, the submitted guess, and buttons to play again or view history[cite: 3].
+- **Result Screen (Correct):** Celebrates a right guess, confirms the result is saved to history, and offers replay or history options[cite: 2].
