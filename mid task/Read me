@@ -1,0 +1,28 @@
+# Task Manager
+
+A task management application built with Flutter that helps organize daily, completed, and repeated tasks with date/time tracking, theme toggling, and notifications[cite: 5, 6, 7].
+
+## Features
+
+- **Task Categorization:** Switch between **Today's Tasks**, **Completed**, and **Repeated** views[cite: 5, 6, 7].
+- **Task Table & Empty State:** Displays task titles, descriptions, and scheduled date/time in a structured table, or shows a prompt to add tasks using the `+` button when empty[cite: 5, 6, 7].
+- **Theme Toggle:** Includes a toggle option to switch between dark and light display modes[cite: 5, 7].
+- **Task Creation & Management:** Add new tasks via `add_task_screen.dart` and manage data locally with `database_helper.dart`[cite: 5, 6, 7].
+- **Progress, Settings & Notifications:** Includes dedicated screens and services for tracking progress (`progress_screen.dart`), adjusting preferences (`settings_screen.dart`), and handling notifications (`notification_service.dart`)[cite: 7].
+
+## Project Structure
+
+- `main.dart` — Application entry point[cite: 7].
+- `task.dart` — Task data model[cite: 7].
+- `home_screen.dart` — Main task manager screen with tabs, theme toggle, and task list[cite: 5, 6, 7].
+- `add_task_screen.dart` — Screen for creating and adding new tasks[cite: 7].
+- `progress_screen.dart` — Screen for viewing task progress[cite: 7].
+- `settings_screen.dart` — Application settings screen[cite: 7].
+- `database_helper.dart` — Local database helper for storing and retrieving tasks[cite: 7].
+- `notification_service.dart` — Handles task reminders and notifications[cite: 7].
+- `pubspec.yaml` — Dependencies and project configuration[cite: 7].
+
+## Screenshots
+
+- **Empty State View:** Displays **Task Manager** header, category tabs, and a prompt to tap `+` to add a task when no tasks exist yet[cite: 6].
+- **Populated Task Table:** Shows **Task Title**, **Description**, and **Date Time** entries along with the mode toggle button and `+` action button[cite: 5, 7].
