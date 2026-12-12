@@ -1,1 +1,31 @@
+# QuickBite
 
+A Flutter food ordering application powered by **Firebase** (Authentication & Cloud Firestore) featuring user account creation and sign-in, cart management, order confirmation with order tracking, and user/order data storage in Firestore.
+
+## Features
+
+- **Account Registration & Sign In:** Allows users to create an account (`Create Account` with name, email, password, and phone) or log in (`Welcome Back` with email and password) using `auth_service.dart` and `signup_screen.dart`.
+- **Shopping Cart & Order Placement:** Supports cart items (`cart_item.dart`, `cart_model.dart`, `cart_screen.dart`) and displays an order summary screen (`Order Placed!`) with Order ID, item quantities/prices, total amount, Cash on Delivery, and a **Track Order** option.
+- **Cloud Firestore Integration:** Connects to Firebase project `quickbite-app-2026` with collections including `foods`, `orders`, and `users` (storing user fields such as `name`, `email`, `phone`, `createdAt`, and `uid`).
+- **User Profile & Order Views:** Includes dedicated screens for orders (`order_screen.dart`), user profile (`profile_screen.dart`), order success (`success_screen.dart`), splash flow (`splash_screen.dart`), and shared UI styling (`colors.dart`, `styles.dart`, `custom_button.dart`, `custom_textfield.dart`).
+
+## Project Structure
+
+- `main.dart` — Application entry point
+- `splash_screen.dart` — Initial splash and startup screen
+- `signup_screen.dart` — User account registration screen
+- `auth_service.dart` — Handles authentication logic
+- `firebase_options.dart` & `firebase_service.dart` — Firebase initialization and Firestore/backend services
+- `cart_item.dart`, `cart_model.dart`, `cart_screen.dart` — Cart data structure and shopping cart UI
+- `order_screen.dart` & `success_screen.dart` — Order management and order confirmation / tracking flow
+- `profile_screen.dart` — User profile screen
+- `colors.dart`, `styles.dart`, `custom_button.dart`, `custom_textfield.dart` — Theme colors, text/layout styles, and reusable UI widgets
+
+## Screenshots
+
+- **Create Account & Welcome Back Screens:** Authentication forms with email, password, name, and phone inputs plus Sign Up / Login actions.
+- **Order Placed Confirmation Screen:** Displays order confirmation (`#QB-4821` sample), itemized food list, total paid (`Rs 2,180` sample), Cash on Delivery badge, and **Track Order** button.
+- **Cloud Firestore (`users` Collection):** Shows stored user document fields (`name`, `email`, `phone`, `createdAt`, `uid`) under `quickbite-app-2026`.
+```[cite: 17, 18, 19, 20, 21, 22, 23]
+
+Agar aap chahein to is README mein apne course code, semester, ya apni details bhi add kar sakte hain.
