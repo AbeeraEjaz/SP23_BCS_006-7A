@@ -1,0 +1,23 @@
+# Student Management System (View Students Data)
+
+A Flutter application for managing student records with Create, Read, Update, and Delete (CRUD) operations and local database persistence[cite: 8, 9].
+
+## Features
+
+- **View Students Data:** Displays student records (`id`, `First Name`, `Last Name`, `Age`) in a structured table[cite: 8, 9].
+- **Add Students:** Navigate to the add student form (`add_user.dart`) via the **Add Students** button to insert new records[cite: 8, 9].
+- **Edit & Delete Records:** Row-level **Edit** and **Delete** action buttons allow updating existing student details or removing records[cite: 8, 9].
+- **Local Database Support:** Uses a model (`user_model.dart`) and database helper (`database_helper.dart`) to manage student data[cite: 8].
+
+## Project Structure
+
+- `main.dart` — Application entry point[cite: 8]
+- `user_model.dart` — Data model representing student attributes[cite: 8]
+- `home_screen.dart` — Main screen displaying the students table and CRUD actions[cite: 8, 9]
+- `add_user.dart` — Screen for adding student records[cite: 8]
+- `database_helper.dart` — Handles local database operations for student records[cite: 8]
+- `pubspec.yaml` — Project dependencies and configuration[cite: 8]
+
+## Screenshots
+
+- **View Students Data:** Shows the student table with sample entries along with **Add Students**, **Edit**, and **Delete** controls[cite: 8, 9].
